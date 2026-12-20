@@ -1,5 +1,7 @@
 # mobile-repair-class-ss (InwSoftwareTh)
 
+> **InwSoftwareTh** อ่านว่า: **เทพ-ซอฟต์แวร์-ทีเฮช** ("Inw" = เทพ ตามสแลงไทย · Th = ทีเฮช)
+
 สกิล AI สำหรับช่างมือถือ — ช่วยระบุรุ่นเครื่อง แล้วดึงข้อมูลเชิงเทคนิคที่ช่างต้องใช้จริงจากหลายแหล่ง: SoC/ชิป, UFS/eMMC, codename, โหมดแฟลช/ปลดล็อก, tool ที่ใช้, auth, test point, ISP/chip-off และ boot key
 
 ไฟล์หลักคือ [`SKILL.md`](./SKILL.md)
